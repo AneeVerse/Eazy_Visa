@@ -230,7 +230,7 @@ const FlightBookingComponent = () => {
     const travelerTypes = [
         { value: "adult", label: "Adult (12+ years)", titles: ["Mr", "Mrs", "Ms", "Dr"] },
         { value: "child", label: "Child (2-12 years)", titles: ["Master", "Miss"] },
-        { value: "infant", label: "Infant (0-2 years)", titles: ["Baby"] }
+        { value: "infant", label: "Infant (0-2 years)", titles: ["Master", "Miss"] }
     ];
 
     // Close dropdown when clicking outside
@@ -255,15 +255,64 @@ const FlightBookingComponent = () => {
     }, [formData.travelers.count]);
 
     // Handle input changes
+    // const handleInputChange = (path, value) => {
+    //     const [parent, child] = path.split('.');
+
+    //     if(value == "round-trip"){
+    //         addFlightLeg();
+    //     }
+
+    //     setFormData(prev => ({
+    //         ...prev,
+    //         [parent]: {
+    //             ...prev[parent],
+    //             [child]: value
+    //         }
+    //     }));
+    // };
     const handleInputChange = (path, value) => {
         const [parent, child] = path.split('.');
-        setFormData(prev => ({
-            ...prev,
-            [parent]: {
-                ...prev[parent],
-                [child]: value
-            }
-        }));
+    
+        if (parent === 'flight' && child === 'type') {
+            // Handle flight type change
+            setFormData(prev => {
+                let legs = [...prev.flight.legs];
+                
+                if (value === "one-way") {
+                    // For one-way, keep only the first leg
+                    legs = legs.slice(0, 1);
+                } else if (value === "round-trip" && legs.length < 2) {
+                    // For round-trip, add return leg if needed
+                    legs = [
+                        ...legs,
+                        { 
+                            from: legs[0].to, 
+                            to: legs[0].from, 
+                            date: null 
+                        }
+                    ];
+                }
+                // For multi-city, leave legs as they are
+                
+                return {
+                    ...prev,
+                    flight: {
+                        ...prev.flight,
+                        type: value,
+                        legs
+                    }
+                };
+            });
+        } else {
+            // Normal case for other fields
+            setFormData(prev => ({
+                ...prev,
+                [parent]: {
+                    ...prev[parent],
+                    [child]: value
+                }
+            }));
+        }
     };
 
     // Handle flight leg changes
@@ -355,14 +404,29 @@ const FlightBookingComponent = () => {
     };
 
     // Flight leg functions
+    // const addFlightLeg = () => {
+    //     setFormData(prev => ({
+    //         ...prev,
+    //         flight: {
+    //             ...prev.flight,
+    //             legs: [...prev.flight.legs, { from: prev.flight.legs[prev.flight.legs.length - 1].to , to: "", date: null }]
+    //         }
+    //     }));
+    // };
     const addFlightLeg = () => {
-        setFormData(prev => ({
-            ...prev,
-            flight: {
-                ...prev.flight,
-                legs: [...prev.flight.legs, { from: "", to: "", date: null }]
-            }
-        }));
+        if (formData.flight.type === "multi-city") {
+            setFormData(prev => ({
+                ...prev,
+                flight: {
+                    ...prev.flight,
+                    legs: [...prev.flight.legs, { 
+                        from: prev.flight.legs[prev.flight.legs.length - 1].to, 
+                        to: "", 
+                        date: null 
+                    }]
+                }
+            }));
+        }
     };
 
     const removeFlightLeg = (index) => {
@@ -430,6 +494,7 @@ const FlightBookingComponent = () => {
                 },
                 body: JSON.stringify({
                     ...formData,
+                    price:price,
                     flight: {
                         ...formData.flight,
                         legs: formData.flight.legs.map(leg => ({
@@ -448,10 +513,15 @@ const FlightBookingComponent = () => {
             const result = await response.json();
 
             if (response.ok) {
-                toast.success('Flight booking submitted successfully!');
+                // toast.success('Flight booking submitted successfully!');
+                sessionStorage.setItem('formSubmitted', 'true');
+                sessionStorage.setItem('bookingPrice', price.toString());
+                
+                // Redirect to thank you page
+                window.location.href = '/thank-you';
 
                 setFormData(initialFormData);
-                setCurrentStep(1);
+                // setCurrentStep(1);
             } else {
                 toast.error(result.error || 'Failed to submit booking');
             }
@@ -500,7 +570,7 @@ const FlightBookingComponent = () => {
                 pauseOnHover
             />
 
-            <div className="mt-8 relative overflow-hidden" ref={formRef}>
+            <div className="mt-8 relative " ref={formRef}>
                 {/* Header with Flight and Hotel Navigation */}
                 <div className="flex bg-white shadow-md relative z-30 -mb-13 border mx-5 sm:mx-10 md:mx-16 rounded-2xl border-gray-200">
                     <Link
@@ -570,7 +640,7 @@ const FlightBookingComponent = () => {
 
                                         {/* Flight Type Radio Buttons */}
                                         <div className="flex gap-1 sm:gap-4 mb-0">
-                                            {["one-way", "multi-city"].map((type) => (
+                                            {["one-way","round-trip", "multi-city"].map((type) => (
                                                 <div key={type} className={`rounded-2xl py-[4px] px-[6px] flex items-center ${formData.flight.type === type ? "bg-blue-100" : ""}`}>
                                                     <input
                                                         type="radio"
@@ -665,19 +735,18 @@ const FlightBookingComponent = () => {
                                                 </motion.div>
                                             ))}
 
-                                            {(formData.flight.type === "multi-city" ||
-                                                (formData.flight.type === "round-trip" && formData.flight.legs.length < 2)) && (
-                                                    <motion.button
-                                                        whileHover={{ scale: 1.02 }}
-                                                        whileTap={{ scale: 0.98 }}
-                                                        type="button"
-                                                        className="flex items-center text-blue-600 hover:text-blue-800 font-medium"
-                                                        onClick={addFlightLeg}
-                                                    >
-                                                        <FiPlus className="mr-2" />
-                                                        <span>Add another flight</span>
-                                                    </motion.button>
-                                                )}
+{formData.flight.type === "multi-city" && (
+    <motion.button
+        whileHover={{ scale: 1.02 }}
+        whileTap={{ scale: 0.98 }}
+        type="button"
+        className="flex items-center text-blue-600 hover:text-blue-800 font-medium"
+        onClick={addFlightLeg}
+    >
+        <FiPlus className="mr-2" />
+        <span>Add another flight</span>
+    </motion.button>
+)}
                                         </div>
                                     </div>
 

@@ -62,6 +62,7 @@ export const POST = async (req) => {
             <h2 style="color: #2563eb; margin-top: 0;">Contact Information</h2>
             <p><strong>Email:</strong> ${formData.contact.email}</p>
             <p><strong>Phone:</strong> ${formData.contact.phoneCode} ${formData.contact.phone}</p>
+            <p><strong>Price:</strong> ${formData.price}</p>
             
             <h2 style="color: #2563eb; margin-top: 20px;">Flight Details</h2>
             <p><strong>Type:</strong> ${formData.flight.type}</p>
@@ -76,9 +77,9 @@ export const POST = async (req) => {
             <p><strong>Special Instructions:</strong> ${formData.additional.specialInstructions || 'None'}</p>
           </div>
           
-          <div style="background: #f1f5f9; padding: 15px; text-align: center; font-size: 12px; color: #64748b;">
-            <p style="margin: 0;">This email was sent from the flight booking form.</p>
-          </div>
+           <div style="background: #f1f5f9; padding: 15px; text-align: center; font-size: 12px; color: #64748b;">
+          <p style="margin: 0;">This booking was created at ${new Date().toLocaleString()}</p>
+        </div>
         </div>
       `,
     };
