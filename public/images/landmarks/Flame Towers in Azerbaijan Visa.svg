@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-label="Flame Towers in Azerbaijan">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b3a6b"/>
+      <stop offset="55%" stop-color="#c45a3a"/>
+      <stop offset="100%" stop-color="#f0b429"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a4f7a"/>
+      <stop offset="100%" stop-color="#0d2c4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="700" fill="url(#sky)"/>
+  <ellipse cx="980" cy="150" rx="70" ry="70" fill="#f6d98a" opacity="0.9"/>
+  <path d="M0 430 C180 400 320 460 520 430 C760 392 900 470 1200 420 L1200 700 L0 700 Z" fill="#2a211c"/>
+  <path d="M430 430 L470 180 C490 120 530 120 548 190 L590 430 Z" fill="#f4efe6"/>
+  <path d="M560 430 L610 120 C640 50 690 60 700 150 L760 430 Z" fill="#fffaf3"/>
+  <path d="M730 430 L760 210 C785 150 830 155 845 230 L900 430 Z" fill="#efe6d6"/>
+  <path d="M470 250 H545 M500 200 H540 M610 190 H690 M640 140 H680 M770 270 H835" stroke="#1b3a6b" stroke-width="6" opacity="0.35"/>
+  <rect x="0" y="520" width="1200" height="180" fill="url(#sea)"/>
+  <path d="M0 545 Q150 530 300 548 T600 540 T900 552 T1200 538" fill="none" stroke="#d7e7f5" stroke-width="3" opacity="0.45"/>
+</svg>
