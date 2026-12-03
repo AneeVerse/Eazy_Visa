@@ -4,7 +4,10 @@ export const countryData = [
     name: "Vietnam",
     slug: "vietnam",
     searchName: "Vietnam VN",
-    price: "500",
+    price: "590",
+    visaFee: "2600",
+    visaFeeNote: "USD 25",
+    serviceFee: "590",
     continent: "Asia",
     isTrending: true,
     isTop: false,
@@ -23,21 +26,15 @@ export const countryData = [
 
     documentsRequired: [
       {
-        category: "Basic Requirements",
+        category: "E-Visa Requirements",
         documents: [
           "Passport (6+ months validity)",
-          "Completed application form",
           "Recent color photo",
-          "Flight itinerary",
-          "Bank statements (6 months)",
-        ],
-      },
-      {
-        category: "Additional Documents",
-        documents: [
-          "Hotel reservations",
-          "Daily schedule plan",
-          "Letter of employment (if working)",
+          "Applicant's phone number",
+          "Travel dates",
+          "Arrival city in Vietnam",
+          "Departure city from Vietnam",
+          "Emergency contact: full name, relationship, address, and phone number",
         ],
       },
     ],
@@ -73,7 +70,9 @@ export const countryData = [
     name: "Bali (Indonesia)",
     slug: "indonesia",
     searchName: "Bali Indonesia ID",
-    price: "500",
+    price: "590",
+    visaFee: "3000",
+    serviceFee: "590",
     continent: "Asia",
     isTrending: true,
     isTop: false,
@@ -85,28 +84,18 @@ export const countryData = [
     description:
       "Bali, Indonesia is known for rice terraces, temples, and beach towns. Indonesia visa guidance covers travel to Bali and the rest of the country.",
 
-    visaType: "E Visa",
+    visaType: "EVOA",
     lengthOfStay: "Up to 60 days",
     validity: "3 months",
     entry: "Single/Multiple",
 
     documentsRequired: [
       {
-        category: "Basic Requirements",
+        category: "EVOA Requirements",
         documents: [
-          "Passport (6+ months validity)",
-          "Completed application form",
-          "Recent color photo",
-          "Flight itinerary",
-          "Bank statements (6 months)",
-        ],
-      },
-      {
-        category: "Additional Documents",
-        documents: [
-          "Hotel reservations",
-          "Daily schedule plan",
-          "Letter of employment (if working)",
+          "Passport copy",
+          "Recent photo",
+          "Return flight ticket",
         ],
       },
     ],
@@ -132,6 +121,66 @@ export const countryData = [
       {
         question: "Is this an e-visa?",
         answer: "Tourist travel to Indonesia is commonly handled as an e-visa. We help you prepare the application.",
+      },
+    ],
+
+    sampleVisaCopy: null,
+  },
+  {
+    id: 1003,
+    name: "Azerbaijan",
+    slug: "azerbaijan",
+    searchName: "Azerbaijan AZ",
+    price: "1180",
+    visaFee: "3000",
+    serviceFee: "1180",
+    continent: "Asia",
+    isTrending: false,
+    isTop: false,
+    visasOnTime: "",
+    flag: "/images/flags/az.webp",
+    landmark: "/images/landmarks/Flame Towers in Azerbaijan Visa.svg",
+    landmarkName: "Flame Towers",
+    altName: "Flame Towers in Azerbaijan Visa",
+    description:
+      "Azerbaijan mixes the Caspian coast with Baku's flame-shaped skyline. Tourist travel is commonly handled as an e-visa.",
+
+    visaType: "E Visa",
+    lengthOfStay: "As per visa issued",
+    validity: "As per visa issued",
+    entry: "Single",
+
+    documentsRequired: [
+      {
+        category: "E-Visa Requirements",
+        documents: [
+          "Passport with at least 6 months validity",
+          "Latest photo",
+        ],
+      },
+    ],
+
+    rejectionReasons: [
+      {
+        title: "Passport Validity",
+        description: "Passport has less than 6 months of validity",
+        icon: "passport",
+      },
+      {
+        title: "Unclear Photo",
+        description: "Photo is old, unclear, or does not match passport requirements",
+        icon: "photo",
+      },
+    ],
+
+    faqs: [
+      {
+        question: "Is Azerbaijan an e-visa?",
+        answer: "Yes. Tourist travel is commonly handled as an e-visa, and we help you prepare the application.",
+      },
+      {
+        question: "How long must my passport be valid?",
+        answer: "Your passport should have at least 6 months of validity.",
       },
     ],
 
@@ -1285,7 +1334,9 @@ export const countryData = [
     id: 1118,
     name: "Georgia",
     searchName: "Georgia",
-    price: "3500",
+    price: "1770",
+    visaFee: "3700",
+    serviceFee: "1770",
     continent: "Europe",
     isTrending: true,
     visasOnTime: "85K+",
@@ -1306,23 +1357,18 @@ export const countryData = [
 
     documentsRequired: [
       {
-        category: "Standard Documents for Georgia Visa",
+        category: "E-Visa Requirements",
         documents: [
-          "Valid passport with at least 6 months validity",
-          "Completed online visa application form",
-          "Recent passport-size photograph",
-          "Confirmed return flight tickets",
-          "Proof of accommodation (hotel booking or invitation letter)",
-          "Proof of sufficient funds (bank statement or salary slips)",
-        ],
-        note: "All documents must be submitted in English or Georgian, or accompanied by a certified translation.",
-      },
-      {
-        category: "Additional Documents for Business Visa",
-        documents: [
-          "Invitation letter from the Georgian company",
-          "Business registration proof",
-          "Meeting schedules or past business engagement documents",
+          "Passport-size photograph",
+          "Passport and travel history in one PDF (bio pages only)",
+          "Mobile number and email",
+          "Previous country visa, if you have travelled outside India (JPEG, optional)",
+          "Aadhaar card",
+          "Contact number registered with Aadhaar",
+          "Bank statement, self or sponsored, bank-issued PDF only (no scan). Minimum balance ₹1.5 lakh held continuously",
+          "Relationship proof if the bank statement is sponsored",
+          "Extra documents such as travel insurance or tickets, as you see fit",
+          "Last 3 years ITR (optional)",
         ],
       },
     ],
@@ -1439,7 +1485,8 @@ export const countryData = [
     id: 3, 
     name: "Singapore",
     searchName: "Singapore SG",
-    price: "4000",
+    price: "4980",
+    visaCharge: "4980",
     continent: "Asia",
     isTrending: false,
     visasOnTime: "280K+",
@@ -1456,21 +1503,19 @@ export const countryData = [
     validity: "2 years",
     entry: "Multiple",
 
-    pdfDownload: "/pdf/Singapore Tourist Visa Checklist- Bangalore.pdf",
+    pdfDownload: null,
 
     documentsRequired: [
       {
-        category: "Standard Documents",
+        category: "Tourist Visa Checklist",
         documents: [
-          "Passport (6+ months validity)",
-          "Form 14A completed",
-          "Recent color photo",
-          "Proof of funds (SGD 1,000+)",
+          "Passport",
+          "2 photos (35×45 mm, matte finish, hair tied, non-smiling, no spectacles, clear forehead, ears visible, 80% face coverage, no black border)",
+          "6 months personal bank statement (minimum balance ₹1,00,000 for 1 person)",
+          "Hotel booking and ticket",
+          "Email and contact number",
+          "3 years ITR acknowledgement",
         ],
-      },
-      {
-        category: "For Business Visits",
-        documents: ["Company letter", "V39A form (if sponsored)"],
       },
     ],
 

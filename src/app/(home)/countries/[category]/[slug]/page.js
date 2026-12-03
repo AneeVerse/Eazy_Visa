@@ -30,6 +30,15 @@ import CountryVisaSolution from "../../../../../components/countries/CountryVisa
 import CountryDetailsServicesVisaSolution from "../../../../../components/countries/CountryDetailsServicesVisaSolution";
 import PopupForm from "../../../../../components/common/PopupForm";
 
+function formatInr(amount) {
+  const value = Number(amount);
+  const hasPaise = Math.round(value * 100) % 100 !== 0;
+  return value.toLocaleString("en-IN", {
+    minimumFractionDigits: hasPaise ? 2 : 0,
+    maximumFractionDigits: 2,
+  });
+}
+
 const CountryDetails = () => {
   const params = useParams();
   const searchParams = useSearchParams();
@@ -163,13 +172,34 @@ const CountryDetails = () => {
                   </div>
                 </div>
                 {/* visa fees */}
-                <div className="border flex items-center gap-2 border-gray-200 rounded-lg p-4">
-                  <GiTakeMyMoney className="text-5xl bg-yellow-100 p-[10px] rounded-lg text-yellow-600" />
+                <div className={`border flex items-center gap-2 border-gray-200 rounded-lg p-4 ${(country.serviceFee || country.visaCharge) ? "md:col-span-2" : ""}`}>
+                  <GiTakeMyMoney className="text-5xl bg-yellow-100 p-[10px] rounded-lg text-yellow-600 shrink-0" />
                   <div>
-                    <h3 className="text-lg font-semibold text-gray-700 mb-0">Visa Fees</h3>
-                    <p className="text-blue-600">₹ {country.price.toLocaleString()}</p>
-                    </div>
-                    </div>
+                    <h3 className="text-lg font-semibold text-gray-700 mb-0">
+                      {country.visaCharge ? "Visa Charge" : country.serviceFee ? "Fees" : "Visa Fees"}
+                    </h3>
+                    {country.visaCharge ? (
+                      <p className="text-sm text-gray-700 mt-1">
+                        Visa charge: <span className="text-blue-600 font-semibold">₹{formatInr(country.visaCharge)}</span> per person
+                      </p>
+                    ) : country.serviceFee ? (
+                      <div className="text-sm text-gray-700 space-y-1 mt-1">
+                        {country.visaFee && (
+                          <p>
+                            Visa fee: <span className="text-blue-600 font-semibold">₹{formatInr(country.visaFee)}</span>
+                            {country.visaFeeNote ? ` (${country.visaFeeNote})` : ""}
+                          </p>
+                        )}
+                        <p>
+                          Service fee: <span className="text-blue-600 font-semibold">₹{formatInr(country.serviceFee)}</span>
+                          <span className="text-gray-500"> (18% GST included)</span>
+                        </p>
+                      </div>
+                    ) : (
+                      <p className="text-blue-600">₹ {Number(country.price).toLocaleString("en-IN")}</p>
+                    )}
+                  </div>
+                </div>
               </div>
             </section>
             {/* add section chat with Us with  Whatsapp icon */}
