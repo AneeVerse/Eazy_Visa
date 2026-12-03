@@ -139,7 +139,7 @@ export const countryData = [
     isTop: false,
     visasOnTime: "",
     flag: "/images/flags/az.webp",
-    landmark: "/images/landmarks/Flame Towers in Azerbaijan Visa.svg",
+    landmark: "/images/landmarks/Flame Towers in Azerbaijan Visa.jpg",
     landmarkName: "Flame Towers",
     altName: "Flame Towers in Azerbaijan Visa",
     description:
