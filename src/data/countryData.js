@@ -244,7 +244,7 @@ export const countryData = [
     "id": 2,
     "name": "Hungary",
     "searchName": "Hungary",
-    "price": "8030",
+    "price": "9600",
     "continent": "Europe",
     "isTop": true,
     "isTrending": false,
@@ -400,9 +400,17 @@ export const countryData = [
         "category": "Biometric Requirement",
         "documents": [
           "Biometric submission is MANDATORY for all applicants.",
-          "Applicants must appear in person for biometric enrolment, wherever applicable.",
-          "Visa Processing Time & Fees",
-          "Note: VFS service charge is payable in cash. Processing times and fees are subject to change as per Embassy/VFS updates. The above fees and requirements are based on the information provided and should be reconfirmed before submission."
+          "Applicants must appear in person for biometric enrolment, wherever applicable."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Adult Visa Fee: ₹9,600",
+          "Child Visa Fee: ₹4,800",
+          "VFS Service Charge: ₹2,560 (payable in cash)",
+          "Processing Time: 15 calendar days from submission.",
+          "Note: Processing times and fees are subject to change as per Embassy/VFS updates. The above fees and requirements are based on the information provided and should be reconfirmed before submission."
         ]
       }
     ],
@@ -438,13 +446,31 @@ export const countryData = [
         "name": "Tourist Visa Checklist",
         "url": "/pdf/HUNGARY TOURIST VISA CHECKLIST.pdf"
       }
-    ]
+    ],
+    "processingTime": "15 calendar days",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Adult Visa Fee",
+          "amount": "₹9,600"
+        },
+        {
+          "label": "Child Visa Fee",
+          "amount": "₹4,800"
+        },
+        {
+          "label": "VFS Service Charge",
+          "amount": "₹2,560"
+        }
+      ],
+      "note": "VFS service charge is payable in cash. Processing times and fees are subject to change."
+    }
   },
   {
     "id": 3,
     "name": "Italy",
     "searchName": "Italy",
-    "price": "8130",
+    "price": "9910",
     "continent": "Europe",
     "isTop": true,
     "isTrending": false,
@@ -612,8 +638,15 @@ export const countryData = [
       {
         "category": "Company Income Tax Returns",
         "documents": [
-          "Company ITR for the last 3 years.",
-          "Visa Fees & Processing Time",
+          "Company ITR for the last 3 years."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Short-Term Visa – Adult: ₹9,910",
+          "Short-Term Visa – Child: ₹4,960",
+          "VFS Service Charges: ₹849",
           "Visa Processing Time: 15–17 working days.",
           "Note: Visa fees and processing timelines are subject to change as per Embassy and VFS regulations. The final document requirements and acceptance are at the discretion of the Embassy/Consulate."
         ]
@@ -641,13 +674,31 @@ export const countryData = [
         "answer": "Extensions are possible only in exceptional circumstances."
       }
     ],
-    "sampleVisaCopy": null
+    "sampleVisaCopy": null,
+    "processingTime": "15–17 working days",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Short-Term Visa – Adult",
+          "amount": "₹9,910"
+        },
+        {
+          "label": "Short-Term Visa – Child",
+          "amount": "₹4,960"
+        },
+        {
+          "label": "VFS Service Charges",
+          "amount": "₹849"
+        }
+      ],
+      "note": "Visa fees and processing timelines are subject to change as per Embassy and VFS regulations."
+    }
   },
   {
     "id": 4,
     "name": "Spain",
     "searchName": "Spain",
-    "price": "8021",
+    "price": "9599",
     "continent": "Europe",
     "isTop": true,
     "isTrending": true,
@@ -816,9 +867,16 @@ export const countryData = [
       {
         "category": "Company Registration Certificate",
         "documents": [
-          "Company Registration Certificate.",
-          "Visa Fees & Processing Time",
-          "Processing time: 15 days",
+          "Company Registration Certificate."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Short-Stay Visa (Adult): INR 9,599",
+          "Children between 6–12 years: INR 4,799",
+          "BLS Service Charges (including service, courier and SMS charges): INR 1,802",
+          "Processing Time: 15 days.",
           "Note: Visa fees and processing timelines are subject to change as per Embassy/Consulate and BLS requirements."
         ]
       }
@@ -855,13 +913,31 @@ export const countryData = [
         "name": "Spain Visa Requirement PDF",
         "url": "/pdf/SPAIN VISA REQUIREMENT.pdf"
       }
-    ]
+    ],
+    "processingTime": "15 days",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Short-Stay Visa (Adult)",
+          "amount": "₹9,599"
+        },
+        {
+          "label": "Children (6–12 years)",
+          "amount": "₹4,799"
+        },
+        {
+          "label": "BLS Service Charges (incl. service, courier & SMS)",
+          "amount": "₹1,802"
+        }
+      ],
+      "note": "Visa fees and processing timelines are subject to change as per Embassy/Consulate and BLS requirements."
+    }
   },
   {
     "id": 5,
     "name": "Switzerland",
     "searchName": "Switzerland",
-    "price": "8100",
+    "price": "9600",
     "continent": "Europe",
     "isTop": true,
     "isTrending": false,
@@ -991,8 +1067,16 @@ export const countryData = [
       {
         "category": "Medical Declaration Form",
         "documents": [
-          "Medical declaration form duly completed and signed by the applicant.",
-          "Visa Fees & Processing Time",
+          "Medical declaration form duly completed and signed by the applicant."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Visa Processing Time: 15 working days",
+          "Visa Fee (Adult): ₹9,600",
+          "Children between 6–12 years: ₹4,800",
+          "VFS Charges: ₹3,100",
           "Note: Processing time and fees are subject to change as per Embassy and VFS guidelines."
         ]
       }
@@ -1020,13 +1104,31 @@ export const countryData = [
         "name": "Swiss Visa Requirement PDF",
         "url": "/pdf/SWISS VISA REQUIREMENT.pdf"
       }
-    ]
+    ],
+    "processingTime": "15 working days",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Visa Fee (Adult)",
+          "amount": "₹9,600"
+        },
+        {
+          "label": "Children (6–12 years)",
+          "amount": "₹4,800"
+        },
+        {
+          "label": "VFS Charges",
+          "amount": "₹3,100"
+        }
+      ],
+      "note": "Processing time and fees are subject to change as per Embassy and VFS guidelines."
+    }
   },
   {
     "id": 6,
     "name": "Netherlands",
     "searchName": "Netherlands",
-    "price": "8100",
+    "price": "9790",
     "continent": "Europe",
     "isTrending": true,
     "visasOnTime": "190K+",
@@ -1154,12 +1256,16 @@ export const countryData = [
         "category": "Colour Photocopies – Mandatory",
         "documents": [
           "All documents must be submitted as colour photocopies.",
-          "Black-and-white photocopies will not be accepted.",
-          "Visa Fees & Charges",
-          "Note: VFS service charges must be paid online.",
-          "Visa Processing Time",
-          "Approximately 45 days.",
-          "Processing time may vary depending on the Embassy/Consulate and individual application circumstances."
+          "Black-and-white photocopies will not be accepted."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Adult Visa Fee: ₹9,790",
+          "Child Visa Fee: ₹4,890",
+          "VFS Service Charges: ₹3,700 (must be paid online)",
+          "Visa Processing Time: Approximately 45 days. Processing time may vary depending on the Embassy/Consulate and individual application circumstances."
         ]
       }
     ],
@@ -1176,13 +1282,31 @@ export const countryData = [
         "answer": "No, they have different visa requirements"
       }
     ],
-    "sampleVisaCopy": null
+    "sampleVisaCopy": null,
+    "processingTime": "Approximately 45 days",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Adult Visa Fee",
+          "amount": "₹9,790"
+        },
+        {
+          "label": "Child Visa Fee",
+          "amount": "₹4,890"
+        },
+        {
+          "label": "VFS Service Charges",
+          "amount": "₹3,700"
+        }
+      ],
+      "note": "VFS service charges must be paid online."
+    }
   },
   {
     "id": 7,
     "name": "Portugal",
     "searchName": "Portugal",
-    "price": "8139",
+    "price": "9167",
     "continent": "Europe",
     "isTop": true,
     "isTrending": false,
@@ -1292,11 +1416,16 @@ export const countryData = [
       {
         "category": "Educational Qualification",
         "documents": [
-          "Photocopy of the highest educational degree certificate (mandatory for first-time Schengen travellers).",
-          "Visa Fees & Other Charges",
-          "VFS and SMS charges are payable in cash.",
-          "Processing Time",
-          "15 Working Days",
+          "Photocopy of the highest educational degree certificate (mandatory for first-time Schengen travellers)."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Adult Visa Fee (Single/Multiple Entry): ₹9,167",
+          "Child Visa Fee (Single/Multiple Entry): ₹4,791",
+          "VFS Charges: ₹3,186 (VFS and SMS charges are payable in cash)",
+          "Processing Time: 15 working days.",
           "Note: Visa fees and service charges are subject to change as per the applicable exchange rate and VFS updates."
         ]
       }
@@ -1323,13 +1452,31 @@ export const countryData = [
         "answer": "Only if requested by consulate"
       }
     ],
-    "sampleVisaCopy": null
+    "sampleVisaCopy": null,
+    "processingTime": "15 working days",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Adult Visa Fee (Single/Multiple Entry)",
+          "amount": "₹9,167"
+        },
+        {
+          "label": "Child Visa Fee (Single/Multiple Entry)",
+          "amount": "₹4,791"
+        },
+        {
+          "label": "VFS Charges",
+          "amount": "₹3,186"
+        }
+      ],
+      "note": "VFS and SMS charges are payable in cash."
+    }
   },
   {
     "id": 8,
     "name": "Austria",
     "searchName": "Austria",
-    "price": "8240",
+    "price": "9200",
     "continent": "Europe",
     "isTop": true,
     "isTrending": true,
@@ -1448,12 +1595,17 @@ export const countryData = [
         "category": "Other Documents",
         "documents": [
           "Declaration Form – duly signed by the applicant.",
-          "Disclaimer Form – duly signed by the applicant.",
-          "Visa Fees and Charges",
+          "Disclaimer Form – duly signed by the applicant."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Adult Short-Stay Visa: ₹9,200",
+          "Child (6–12 years): ₹4,600",
+          "VFS Service Charges: ₹2,319",
+          "Processing Time (Delhi Submission): Minimum 15 calendar days. Applicants are advised to apply well in advance of their intended travel dates.",
           "Visa fees and service charges are subject to change.",
-          "Processing Time – Delhi Submission",
-          "Minimum 15 calendar days.",
-          "Applicants are advised to apply well in advance of their intended travel dates.",
           "Important: Submission of all the above documents does not guarantee visa approval. The Embassy may request additional documents or information during the application process."
         ]
       }
@@ -1490,13 +1642,31 @@ export const countryData = [
         "name": "Tourist Visa Checklist",
         "url": "/pdf/Austria Tourist Visa checklist.pdf"
       }
-    ]
+    ],
+    "processingTime": "Minimum 15 calendar days",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Adult Short-Stay Visa",
+          "amount": "₹9,200"
+        },
+        {
+          "label": "Child (6–12 years)",
+          "amount": "₹4,600"
+        },
+        {
+          "label": "VFS Service Charges",
+          "amount": "₹2,319"
+        }
+      ],
+      "note": "Visa fees and service charges are subject to change."
+    }
   },
   {
     "id": 9,
     "name": "Belgium",
     "searchName": "Belgium",
-    "price": "8460",
+    "price": "10170",
     "isTop": true,
     "continent": "Europe",
     "isTrending": false,
@@ -1623,11 +1793,16 @@ export const countryData = [
         "category": "Invitation Letter from Belgian Company",
         "documents": [
           "Invitation letter from the inviting company in Belgium.",
-          "The letter must clearly mention the exact purpose of the visit and the intended period of stay.",
-          "VISA FEES & OTHER CHARGES",
-          "Note: VFS service charges are payable in cash.",
-          "VISA PROCESSING TIME",
-          "As a general rule, the Embassy/Consulate takes approximately 15 calendar days to make a decision on a visa application. Processing time may vary depending on the individual application and any additional verification required.",
+          "The letter must clearly mention the exact purpose of the visit and the intended period of stay."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Short-Stay Visa – Adult: ₹10,170",
+          "Short-Stay Visa – Child (6–12 years): ₹5,085",
+          "VFS Service Charges: ₹2,825 (payable in cash)",
+          "Processing Time: Approximately 15 calendar days. Processing time may vary depending on the individual application and any additional verification required.",
           "Important: Submission of the above documents does not guarantee visa approval. The Embassy/Consulate may request additional documents or information if required."
         ]
       }
@@ -1664,13 +1839,31 @@ export const countryData = [
         "name": "Tourist Visa Checklist",
         "url": "/pdf/Belgium Tourist visa checklist.pdf"
       }
-    ]
+    ],
+    "processingTime": "Approximately 15 calendar days",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Short-Stay Visa – Adult",
+          "amount": "₹10,170"
+        },
+        {
+          "label": "Short-Stay Visa – Child (6–12 years)",
+          "amount": "₹5,085"
+        },
+        {
+          "label": "VFS Service Charges",
+          "amount": "₹2,825"
+        }
+      ],
+      "note": "VFS service charges are payable in cash."
+    }
   },
   {
     "id": 10,
     "name": "Greece",
     "searchName": "Greece",
-    "price": "8190",
+    "price": "9990",
     "continent": "Europe",
     "isTrending": true,
     "visasOnTime": "210K+",
@@ -1818,11 +2011,15 @@ export const countryData = [
       {
         "category": "Personal Appearance",
         "documents": [
-          "Personal appearance of the applicant is MANDATORY for every visa application.",
-          "Visa Fees & Other Charges",
-          "Visa Processing Time",
-          "Normal processing time: 15 working days from the date of submission.",
-          "Processing time may be extended up to 45 working days, depending on the application and Embassy requirements.",
+          "Personal appearance of the applicant is MANDATORY for every visa application."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Adult Visa Fee: ₹9,990",
+          "GVCW Service Charges: ₹3,330",
+          "Normal processing time: 15 working days from the date of submission. Processing time may be extended up to 45 working days, depending on the application and Embassy requirements.",
           "Note: Fees and processing timelines are subject to change as per Embassy and GVCW updates."
         ]
       }
@@ -1849,7 +2046,21 @@ export const countryData = [
         "answer": "Check latest travel advisories before application"
       }
     ],
-    "sampleVisaCopy": null
+    "sampleVisaCopy": null,
+    "processingTime": "15 working days (up to 45)",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Adult Visa Fee",
+          "amount": "₹9,990"
+        },
+        {
+          "label": "GVCW Service Charges",
+          "amount": "₹3,330"
+        }
+      ],
+      "note": "Fees and processing timelines are subject to change as per Embassy and GVCW updates."
+    }
   },
   {
     "id": 11,
@@ -2001,8 +2212,16 @@ export const countryData = [
       {
         "category": "Biometric Requirements",
         "documents": [
-          "Biometric submission is mandatory for all applicants, subject to applicable exemptions under visa rules.",
-          "Visa Processing Details",
+          "Biometric submission is mandatory for all applicants, subject to applicable exemptions under visa rules."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Estimated Processing Time: 3–4 weeks",
+          "Visa Fee: EUR 90",
+          "VFS Service Charge: EUR 20",
+          "Biometric Submission: Mandatory",
           "Note: Visa fees, VFS service charges, document requirements and processing timelines are subject to change as per the Embassy and VFS Global guidelines."
         ]
       }
@@ -2029,13 +2248,28 @@ export const countryData = [
         "answer": "Norway is largely cashless - cards preferred"
       }
     ],
-    "sampleVisaCopy": null
+    "sampleVisaCopy": null,
+    "priceLabel": "EUR 90",
+    "processingTime": "3–4 weeks",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Visa Fee",
+          "amount": "EUR 90"
+        },
+        {
+          "label": "VFS Service Charge",
+          "amount": "EUR 20"
+        }
+      ],
+      "note": "Biometric submission is mandatory. Fees and timelines are subject to Embassy and VFS Global guidelines."
+    }
   },
   {
     "id": 12,
     "name": "Denmark",
     "searchName": "Denmark",
-    "price": "8500",
+    "price": "8910",
     "continent": "Europe",
     "isTrending": false,
     "visasOnTime": "155K+",
@@ -2164,11 +2398,16 @@ export const countryData = [
           "Addressed to the Royal Danish Embassy.",
           "Must mention the purpose and duration of the visit.",
           "Details of expenses and sponsorship.",
-          "Full names and passport numbers of all applicants.",
-          "Visa Fees & Processing Time",
-          "Visa fee: Payable online.",
-          "VFS charges: Payable in cash.",
-          "Estimated processing time: 12 working days.",
+          "Full names and passport numbers of all applicants."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Adult Visit Visa (30 days–1 year): ₹8,910 (payable online)",
+          "Child Visa: ₹4,450",
+          "VFS Service Charges: ₹1,900 (payable in cash)",
+          "Estimated Processing Time: 12 working days.",
           "Note: Fees, documentation requirements and processing timelines are based on the details provided and should be reconfirmed with the Danish Embassy/VFS before submission."
         ]
       }
@@ -2195,13 +2434,31 @@ export const countryData = [
         "answer": "Yes, shows prepaid attractions and transport"
       }
     ],
-    "sampleVisaCopy": null
+    "sampleVisaCopy": null,
+    "processingTime": "12 working days",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Adult Visit Visa (30 days–1 year)",
+          "amount": "₹8,910"
+        },
+        {
+          "label": "Child Visa",
+          "amount": "₹4,450"
+        },
+        {
+          "label": "VFS Service Charges",
+          "amount": "₹1,900"
+        }
+      ],
+      "note": "Visa fee is payable online. VFS service charges are payable in cash."
+    }
   },
   {
     "id": 13,
     "name": "Finland",
     "searchName": "Finland",
-    "price": "8200",
+    "price": "8900",
     "continent": "Europe",
     "isTrending": true,
     "visasOnTime": "125K+",
@@ -2338,11 +2595,17 @@ export const countryData = [
         "category": "Company Covering Letter",
         "documents": [
           "Covering letter addressed to The Embassy of Finland on the company's official letterhead.",
-          "Must mention the purpose of visit, duration of stay and expenses clause.",
-          "Visa Fees & Processing Time",
-          "VFS service charges are payable in cash only. Fees are subject to change.",
-          "Estimated Processing Time: 15 Calendar Days.",
-          "Note: Processing time may vary depending on the Embassy's requirements and individual application circumstances."
+          "Must mention the purpose of visit, duration of stay and expenses clause."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Visa Fee – Adult: ₹8,900",
+          "Visa Fee – Child (6–12 years): ₹4,450",
+          "VFS Service Charges: ₹1,900 (payable in cash only)",
+          "Estimated Processing Time: 15 calendar days.",
+          "Note: Processing time may vary depending on the Embassy's requirements and individual application circumstances. Fees are subject to change."
         ]
       }
     ],
@@ -2369,7 +2632,24 @@ export const countryData = [
       }
     ],
     "sampleVisaCopy": null,
-    "specialNotes": "Lapland visits require extra documentation for winter activities between November-March"
+    "specialNotes": "Lapland visits require extra documentation for winter activities between November-March",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Visa Fee – Adult",
+          "amount": "₹8,900"
+        },
+        {
+          "label": "Visa Fee – Child (6–12 years)",
+          "amount": "₹4,450"
+        },
+        {
+          "label": "VFS Service Charges",
+          "amount": "₹1,900"
+        }
+      ],
+      "note": "VFS service charges are payable in cash only. Fees are subject to change."
+    }
   },
   {
     "id": 14,
@@ -2388,7 +2668,7 @@ export const countryData = [
     "lengthOfStay": "Up to 90 days",
     "validity": "6 months",
     "entryType": "Single/Multiple",
-    "processingTime": "10-15 working days",
+    "processingTime": "Approximately 10–12 calendar days",
     "pdfDownload": "/pdf/Sweden Visa Checklist.pdf",
     "documentsRequired": [
       {
@@ -2528,9 +2808,15 @@ export const countryData = [
       {
         "category": "Medical Form",
         "documents": [
-          "Duly completed medical form.",
-          "Visa Fees and Processing Time",
-          "VFS service charges are payable in cash.",
+          "Duly completed medical form."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Adult Visa Fee: EUR 90",
+          "Children between 6–12 years: EUR 45",
+          "VFS Service Charges: ₹2,040 (payable in cash)",
           "Processing Time: Approximately 10–12 calendar days.",
           "Note: Processing time is indicative and may vary depending on the Embassy's assessment and requirements."
         ]
@@ -2559,13 +2845,31 @@ export const countryData = [
       }
     ],
     "sampleVisaCopy": null,
-    "specialNotes": "Stockholm archipelago visits require detailed ferry schedules in summer months"
+    "specialNotes": "Stockholm archipelago visits require detailed ferry schedules in summer months",
+    "priceLabel": "EUR 90",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Adult Visa Fee",
+          "amount": "EUR 90"
+        },
+        {
+          "label": "Children (6–12 years)",
+          "amount": "EUR 45"
+        },
+        {
+          "label": "VFS Service Charges",
+          "amount": "₹2,040"
+        }
+      ],
+      "note": "VFS service charges are payable in cash."
+    }
   },
   {
     "id": 15,
     "name": "Iceland",
     "searchName": "Iceland",
-    "price": "8100",
+    "price": "9180",
     "continent": "Europe",
     "isTrending": true,
     "visasOnTime": "110K+",
@@ -2578,7 +2882,7 @@ export const countryData = [
     "lengthOfStay": "Up to 90 days",
     "validity": "6 months",
     "entryType": "Single/Multiple",
-    "processingTime": "10-15 working days",
+    "processingTime": "Approximately 10–15 working days",
     "pdfDownload": "/pdf/Iceland Visa Checklist.pdf",
     "documentsRequired": [
       {
@@ -2713,11 +3017,15 @@ export const countryData = [
         "category": "Biometric Requirements",
         "documents": [
           "Biometrics are mandatory for all applicants.",
-          "Applicants must provide their biometric information as per the applicable visa application procedure.",
-          "Visa Fees & Processing Time",
-          "Payment Details:",
-          "Visa fees must be paid online.",
-          "VFS service charges are payable in cash.",
+          "Applicants must provide their biometric information as per the applicable visa application procedure."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Adult Visit Visa (30 days–1 year): ₹9,180 (payable online)",
+          "Child Visa: ₹4,590",
+          "VFS Service Charges: ₹2,958 (payable in cash)",
           "Processing Time: Approximately 10–15 working days.",
           "Note: Visa fees and processing times are subject to change as per Embassy/VFS guidelines."
         ]
@@ -2746,7 +3054,24 @@ export const countryData = [
       }
     ],
     "sampleVisaCopy": null,
-    "specialNotes": "F-road mountain routes require certified 4x4 vehicles between June-September"
+    "specialNotes": "F-road mountain routes require certified 4x4 vehicles between June-September",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Adult Visit Visa (30 days–1 year)",
+          "amount": "₹9,180"
+        },
+        {
+          "label": "Child Visa",
+          "amount": "₹4,590"
+        },
+        {
+          "label": "VFS Service Charges",
+          "amount": "₹2,958"
+        }
+      ],
+      "note": "Visa fees must be paid online. VFS service charges are payable in cash."
+    }
   },
   {
     "id": 1116,
@@ -2960,7 +3285,7 @@ export const countryData = [
     "id": 17,
     "name": "Poland",
     "searchName": "Poland",
-    "price": "8005",
+    "price": "9504",
     "continent": "Europe",
     "isTrending": true,
     "visasOnTime": "185K+",
@@ -2973,7 +3298,7 @@ export const countryData = [
     "lengthOfStay": "Up to 90 days",
     "validity": "6 months",
     "entryType": "Single/Multiple",
-    "processingTime": "10-15 working days",
+    "processingTime": "15 working days",
     "pdfDownload": "/pdf/Poland Visa Checklist.pdf",
     "documentsRequired": [
       {
@@ -3088,9 +3413,16 @@ export const countryData = [
       {
         "category": "Certificate of Incorporation",
         "documents": [
-          "Certificate of Incorporation of the Indian company.",
-          "Visa Fees & Processing Time",
-          "Processing Time: 15 Working Days",
+          "Certificate of Incorporation of the Indian company."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Adult Visa Fee: ₹9,504",
+          "Child Visa Fee (6–12 years): ₹4,752",
+          "VFS Service Charges: ₹1,026",
+          "Processing Time: 15 working days.",
           "Note: Visa fees and processing times are subject to change as per the Embassy/Consulate and VFS Global guidelines."
         ]
       }
@@ -3118,7 +3450,24 @@ export const countryData = [
       }
     ],
     "sampleVisaCopy": null,
-    "specialNotes": "Historic site visits (like Auschwitz) require advance online registrations"
+    "specialNotes": "Historic site visits (like Auschwitz) require advance online registrations",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Adult Visa Fee",
+          "amount": "₹9,504"
+        },
+        {
+          "label": "Child Visa Fee (6–12 years)",
+          "amount": "₹4,752"
+        },
+        {
+          "label": "VFS Service Charges",
+          "amount": "₹1,026"
+        }
+      ],
+      "note": "Visa fees and processing times are subject to change as per Embassy/Consulate and VFS Global guidelines."
+    }
   },
   {
     "id": 3,
@@ -3180,7 +3529,7 @@ export const countryData = [
     "id": 114,
     "name": "Croatia",
     "searchName": "Croatia HR",
-    "price": "8200",
+    "price": "10200",
     "continent": "Europe",
     "isTrending": true,
     "visasOnTime": "190K+",
@@ -3340,8 +3689,14 @@ export const countryData = [
       {
         "category": "Company Income Tax Returns",
         "documents": [
-          "Company ITR for the last 3 years.",
-          "VISA FEES AND PROCESSING TIME",
+          "Company ITR for the last 3 years."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Visa Fee: ₹10,200 (Equivalent to EUR 90)",
+          "VFS Service Charges: ₹2,553",
           "Standard Visa Processing Time: Approximately 30 calendar days.",
           "Note: Visa fees and VFS service charges are subject to change without prior notice. Visa approval is at the sole discretion of the Embassy of the Republic of Croatia."
         ]
@@ -3369,13 +3724,27 @@ export const countryData = [
         "answer": "No, you must apply through VFS or the Croatian consulate."
       }
     ],
-    "sampleVisaCopy": null
+    "sampleVisaCopy": null,
+    "processingTime": "Approximately 30 calendar days",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Visa Fee (Equivalent to EUR 90)",
+          "amount": "₹10,200"
+        },
+        {
+          "label": "VFS Service Charges",
+          "amount": "₹2,553"
+        }
+      ],
+      "note": "Visa fees and VFS service charges are subject to change without prior notice."
+    }
   },
   {
     "id": 115,
     "name": "Malta",
     "searchName": "Malta MT",
-    "price": "8219",
+    "price": "9173",
     "continent": "Europe",
     "isTrending": false,
     "visasOnTime": "160K+",
@@ -3446,7 +3815,10 @@ export const countryData = [
       {
         "category": "Visa Fees",
         "documents": [
-          "Required as per embassy guidelines."
+          "Adult Visa Fee: INR 9,173",
+          "Child Between 6–12 Years: INR 4,587",
+          "VFS Service Charge: INR 2,690",
+          "Note: Visa fees and VFS service charges are subject to change without prior notice."
         ]
       },
       {
@@ -3490,13 +3862,31 @@ export const countryData = [
         "answer": "Yes, within the Schengen area."
       }
     ],
-    "sampleVisaCopy": "/pdf/visa-samples/malta-visa-sample.pdf"
+    "sampleVisaCopy": "/pdf/visa-samples/malta-visa-sample.pdf",
+    "processingTime": "Up to 3 weeks",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Adult Visa Fee",
+          "amount": "₹9,173"
+        },
+        {
+          "label": "Child (6–12 years)",
+          "amount": "₹4,587"
+        },
+        {
+          "label": "VFS Service Charge",
+          "amount": "₹2,690"
+        }
+      ],
+      "note": "Visa fees and VFS service charges are subject to change without prior notice."
+    }
   },
   {
     "id": 116,
     "name": "Germany",
     "searchName": "Germany DE",
-    "price": "8000",
+    "price": "9100",
     "continent": "Europe",
     "isTrending": true,
     "visasOnTime": "450K+",
@@ -3664,11 +4054,17 @@ export const countryData = [
           "Applicants travelling internationally for the first time should carry:",
           "Last 3 months' salary slips.",
           "Appointment letter from the current employer.",
-          "Educational certificates.",
-          "Visa Fees & Processing Time",
-          "VFS service charges are payable in cash. Fees are subject to change.",
+          "Educational certificates."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Adult Visa Fee: ₹9,100",
+          "Child Visa Fee: ₹4,600",
+          "VFS Service Charges: ₹1,930 (payable in cash)",
           "Minimum Processing Time: 15 working days.",
-          "Note: Processing time may vary depending on the application and the Consulate's requirements."
+          "Note: Processing time may vary depending on the application and the Consulate's requirements. Fees are subject to change."
         ]
       }
     ],
@@ -3694,7 +4090,25 @@ export const countryData = [
         "answer": "Yes, fingerprints and photo are mandatory."
       }
     ],
-    "sampleVisaCopy": "/pdf/visa-samples/germany-visa-sample.pdf"
+    "sampleVisaCopy": "/pdf/visa-samples/germany-visa-sample.pdf",
+    "processingTime": "Minimum 15 working days",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Adult Visa Fee",
+          "amount": "₹9,100"
+        },
+        {
+          "label": "Child Visa Fee",
+          "amount": "₹4,600"
+        },
+        {
+          "label": "VFS Service Charges",
+          "amount": "₹1,930"
+        }
+      ],
+      "note": "VFS service charges are payable in cash. Fees are subject to change."
+    }
   },
   {
     "id": 9,
@@ -4229,7 +4643,7 @@ export const countryData = [
     "name": "Bulgaria",
     "slug": "bulgaria",
     "searchName": "Bulgaria BG",
-    "price": "8200",
+    "price": "9900",
     "continent": "Europe",
     "isTop": false,
     "isTrending": false,
@@ -4377,20 +4791,40 @@ export const countryData = [
           "Be certified by a Notary Public in Bulgaria.",
           "Be certified by the Migration Directorate of the Ministry of Interior of Bulgaria.",
           "Official Website for Invitation–Declaration Information:",
-          "https://mvr.bg/migration/en/administrative-services/administrative-servces/other-administrative-servces",
-          "VISA FEES & PROCESSING TIME",
+          "https://mvr.bg/migration/en/administrative-services/administrative-servces/other-administrative-servces"
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Bulgaria Visa Fee: ₹9,900",
+          "VFS Service Charges: ₹2,530",
           "Estimated Processing Time: Approximately 15 working days from the date of submission of the visa application.",
           "Note: Visa fees and VFS service charges are subject to change without prior notice."
         ]
       }
-    ]
+    ],
+    "processingTime": "Approximately 15 working days",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Bulgaria Visa Fee",
+          "amount": "₹9,900"
+        },
+        {
+          "label": "VFS Service Charges",
+          "amount": "₹2,530"
+        }
+      ],
+      "note": "Visa fees and VFS service charges are subject to change without prior notice."
+    }
   },
   {
     "id": 2002,
     "name": "Czech Republic",
     "slug": "czechrepublic",
     "searchName": "Czech Republic Czechia CZ",
-    "price": "8200",
+    "price": "9100",
     "continent": "Europe",
     "isTop": false,
     "isTrending": true,
@@ -4534,14 +4968,38 @@ export const countryData = [
           "Duration of the proposed stay.",
           "Details of all applicants, including full names and passport numbers.",
           "Expenses and sponsorship details.",
-          "Confirmation of who will bear the travel, accommodation and other expenses.",
-          "Visa Fees and Processing Time",
-          "Processing time",
-          "Approximately 20 calendar days for a decision on the visa application.",
+          "Confirmation of who will bear the travel, accommodation and other expenses."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Visa Fee (Adult): ₹9,100",
+          "Child between 6 to 12 years: ₹4,500",
+          "VFS Service Charges: ₹2,022",
+          "Processing Time: Approximately 20 calendar days for a decision on the visa application.",
           "Note: Visa fees and processing timelines are subject to change and are determined by the Embassy/Consulate and VFS Global."
         ]
       }
-    ]
+    ],
+    "processingTime": "Approximately 20 calendar days",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Visa Fee (Adult)",
+          "amount": "₹9,100"
+        },
+        {
+          "label": "Child (6–12 years)",
+          "amount": "₹4,500"
+        },
+        {
+          "label": "VFS Service Charges",
+          "amount": "₹2,022"
+        }
+      ],
+      "note": "Visa fees and processing timelines are subject to change and are determined by the Embassy/Consulate and VFS Global."
+    }
   },
   {
     "id": 2003,
@@ -4631,15 +5089,46 @@ export const countryData = [
           "Sponsor's employment proof or business ownership documents.",
           "Sponsor's ITR acknowledgement receipts for the last 2 assessment years."
         ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Embassy: Embassy of Estonia, New Delhi",
+          "Visa Category: Short-Stay Schengen Business Visa (Type C)",
+          "Visa Fee – Adults: EUR 90 / INR 9,085",
+          "Visa Fee – Children (6–12 years): EUR 45 / INR 4,545",
+          "VFS Service Charge: INR 1,900",
+          "Processing Time: Approximately 15 calendar days.",
+          "Travel Insurance Information: https://www.vfsglobal.com/estonia/india/pdf/Travel-Insurance-Companies-Family.pdf",
+          "Important Note: Visa processing time may vary depending on the individual application and the Embassy's requirements. The Embassy may request additional documents or information during the application process."
+        ]
       }
-    ]
+    ],
+    "processingTime": "Approximately 15 calendar days",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Visa Fee – Adults",
+          "amount": "EUR 90 / ₹9,085"
+        },
+        {
+          "label": "Visa Fee – Children (6–12 years)",
+          "amount": "EUR 45 / ₹4,545"
+        },
+        {
+          "label": "VFS Service Charge",
+          "amount": "₹1,900"
+        }
+      ],
+      "note": "Embassy of Estonia, New Delhi · Short-Stay Schengen Business Visa (Type C)."
+    }
   },
   {
     "id": 2004,
     "name": "France",
     "slug": "france",
     "searchName": "France FR",
-    "price": "8300",
+    "price": "9901",
     "continent": "Europe",
     "isTop": true,
     "isTrending": true,
@@ -4811,19 +5300,39 @@ export const countryData = [
       {
         "category": "Indian Company Registration Certificate",
         "documents": [
-          "Copy of the Indian company's registration certificate.",
-          "Visa Fees & Processing Time",
+          "Copy of the Indian company's registration certificate."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Short-Stay / Transit Visa (Adult): ₹9,901",
+          "VFS Service Charges: ₹2,333",
           "Note: Visa fees and VFS service charges are subject to change. Processing time may vary depending on the Consulate's workload."
         ]
       }
-    ]
+    ],
+    "processingTime": "Varies by Consulate workload",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Short-Stay / Transit Visa (Adult)",
+          "amount": "₹9,901"
+        },
+        {
+          "label": "VFS Service Charges",
+          "amount": "₹2,333"
+        }
+      ],
+      "note": "Visa fees and VFS service charges are subject to change."
+    }
   },
   {
     "id": 2005,
     "name": "Latvia",
     "slug": "latvia",
     "searchName": "Latvia LV",
-    "price": "8200",
+    "price": "9050",
     "continent": "Europe",
     "isTop": false,
     "isTrending": false,
@@ -4979,19 +5488,45 @@ export const countryData = [
           "Invitation letter from the Latvian company.",
           "Must contain the company seal and signature of the authorised signatory.",
           "A scanned copy of the invitation letter is also accepted.",
-          "The invitation letter must not be dated more than 6 months before the visa application submission date.",
-          "Visa Processing Time & Fees",
+          "The invitation letter must not be dated more than 6 months before the visa application submission date."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Adult Visa Fee: ₹9,050",
+          "Child Visa Fee: ₹4,525",
+          "VFS Service Charge: ₹2,715 (payable in cash)",
+          "Processing Time: 15 days from the date of submission.",
           "Note: Visa fees, service charges, processing times and document requirements are subject to change. Please verify the latest requirements with the Embassy of Latvia/VFS before submission."
         ]
       }
-    ]
+    ],
+    "processingTime": "15 days from submission",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Adult Visa Fee",
+          "amount": "₹9,050"
+        },
+        {
+          "label": "Child Visa Fee",
+          "amount": "₹4,525"
+        },
+        {
+          "label": "VFS Service Charge",
+          "amount": "₹2,715 (payable in cash)"
+        }
+      ],
+      "note": "Visa fees, service charges, processing times and document requirements are subject to change."
+    }
   },
   {
     "id": 2006,
     "name": "Lithuania",
     "slug": "lithuania",
     "searchName": "Lithuania LT",
-    "price": "8200",
+    "price": "9100",
     "continent": "Europe",
     "isTop": false,
     "isTrending": false,
@@ -5131,22 +5666,40 @@ export const countryData = [
           "Company registration certificate from India or the relevant country.",
           "Dispatch letter or permission letter from the present employer.",
           "Company's financial documents.",
-          "Additional documents supporting the company's business activities and explaining the purpose and conditions of the proposed visit.",
-          "Visa Fees & Charges",
-          "Note: INR equivalents and service charges may change depending on the applicable exchange rate and VFS fee updates.",
-          "Visa Processing Time",
-          "14–17 working days (approximate).",
-          "Note: Processing time may vary depending on the Embassy's requirements and individual application circumstances."
+          "Additional documents supporting the company's business activities and explaining the purpose and conditions of the proposed visit."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Visa Fee: EUR 90 (Approx. ₹9,100)",
+          "VFS Service Charges: ₹2,191",
+          "Visa Processing Time: 14–17 working days (approximate).",
+          "Note: INR equivalents and service charges may change depending on the applicable exchange rate and VFS fee updates. Processing time may vary depending on the Embassy's requirements and individual application circumstances."
         ]
       }
-    ]
+    ],
+    "processingTime": "14–17 working days (approx.)",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Visa Fee",
+          "amount": "EUR 90 (Approx. ₹9,100)"
+        },
+        {
+          "label": "VFS Service Charges",
+          "amount": "₹2,191"
+        }
+      ],
+      "note": "INR equivalents and service charges may change depending on exchange rate and VFS updates."
+    }
   },
   {
     "id": 2007,
     "name": "Luxembourg",
     "slug": "luxembourg",
     "searchName": "Luxembourg LU",
-    "price": "8300",
+    "price": "9900",
     "continent": "Europe",
     "isTop": false,
     "isTrending": false,
@@ -5292,15 +5845,38 @@ export const countryData = [
         "documents": [
           "Required if the inviting/employing company is sponsoring the applicant's travel expenses.",
           "Bank statement for the last 3 months.",
-          "Statement must include the bank branch manager's name, signature and bank details.",
-          "Visa Fees & Processing Time",
-          "VFS service charges are payable in cash. Fees are subject to change.",
-          "Minimum Processing Time: 10 Days",
-          "Processing time is indicative and may vary depending on the application and Embassy requirements.",
-          "Note: The above checklist has been professionally formatted based on the information provided. Please verify the latest visa fees, document requirements and processing timelines with the Luxembourg Embassy/VFS before submission."
+          "Statement must include the bank branch manager's name, signature and bank details."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Short-Stay Visa – Adult: ₹9,900",
+          "Short-Stay Visa – Child (6–12 years): ₹4,950",
+          "VFS Service Charges: ₹2,420 (payable in cash)",
+          "Minimum Processing Time: 10 days (indicative and may vary depending on the application and Embassy requirements).",
+          "Note: Please verify the latest visa fees, document requirements and processing timelines with the Luxembourg Embassy/VFS before submission."
         ]
       }
-    ]
+    ],
+    "processingTime": "Minimum 10 days",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Short-Stay Visa – Adult",
+          "amount": "₹9,900"
+        },
+        {
+          "label": "Short-Stay Visa – Child (6–12 years)",
+          "amount": "₹4,950"
+        },
+        {
+          "label": "VFS Service Charges",
+          "amount": "₹2,420"
+        }
+      ],
+      "note": "VFS service charges are payable in cash. Fees are subject to change."
+    }
   },
   {
     "id": 2008,
@@ -5459,11 +6035,38 @@ export const countryData = [
       {
         "category": "Slovenian Company Income Tax Return",
         "documents": [
-          "Company ITR for the last three years.",
-          "Visa Fees & Processing Time",
+          "Company ITR for the last three years."
+        ]
+      },
+      {
+        "category": "Visa Fees & Processing Time",
+        "documents": [
+          "Visa Processing Time: 15 working days",
+          "Adult Visa Fee: €90",
+          "Children between 6–12 years: €45",
+          "VFS Service Charge: ₹2,722",
           "Note: Processing time is indicative and may vary depending on the Embassy's assessment."
         ]
       }
-    ]
+    ],
+    "priceLabel": "€90",
+    "processingTime": "15 working days",
+    "visaFeeBreakdown": {
+      "items": [
+        {
+          "label": "Adult Visa Fee",
+          "amount": "€90"
+        },
+        {
+          "label": "Children (6–12 years)",
+          "amount": "€45"
+        },
+        {
+          "label": "VFS Service Charge",
+          "amount": "₹2,722"
+        }
+      ],
+      "note": "Processing time is indicative and may vary depending on the Embassy's assessment."
+    }
   }
 ];

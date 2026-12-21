@@ -287,7 +287,7 @@ export default function CountrySection() {
             name={country.name}
             slug={country.slug}
             continent={country.continent}
-            price={`₹${country.price}`}
+            price={country.priceLabel || `₹${country.price}`}
             visasOnTime={country.visasOnTime}
             isTrending={country.isTrending || false}
             visaType={country.visaType || "Tourist Visa"}

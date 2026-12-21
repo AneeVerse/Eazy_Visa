@@ -171,17 +171,38 @@ const CountryDetails = () => {
                     <p>{country.validity}</p>
                   </div>
                 </div>
+                {/* processing time (when available) */}
+                {country.processingTime && (
+                  <div className="border flex items-center gap-2 border-gray-200 rounded-lg p-4">
+                    <FaRegClock className="text-5xl bg-indigo-100 p-[10px] rounded-lg text-indigo-600 shrink-0" />
+                    <div>
+                      <h3 className="text-lg font-semibold text-gray-700 mb-0">Processing Time</h3>
+                      <p>{country.processingTime}</p>
+                    </div>
+                  </div>
+                )}
                 {/* visa fees */}
-                <div className={`border flex items-center gap-2 border-gray-200 rounded-lg p-4 ${(country.serviceFee || country.visaCharge) ? "md:col-span-2" : ""}`}>
+                <div className={`border flex items-center gap-2 border-gray-200 rounded-lg p-4 ${(country.serviceFee || country.visaCharge || country.visaFeeBreakdown) ? "md:col-span-2" : ""}`}>
                   <GiTakeMyMoney className="text-5xl bg-yellow-100 p-[10px] rounded-lg text-yellow-600 shrink-0" />
-                  <div>
+                  <div className="w-full">
                     <h3 className="text-lg font-semibold text-gray-700 mb-0">
-                      {country.visaCharge ? "Visa Charge" : country.serviceFee ? "Fees" : "Visa Fees"}
+                      {country.visaCharge ? "Visa Charge" : (country.serviceFee || country.visaFeeBreakdown) ? "Visa Fees & Charges" : "Visa Fees"}
                     </h3>
                     {country.visaCharge ? (
                       <p className="text-sm text-gray-700 mt-1">
                         Visa charge: <span className="text-blue-600 font-semibold">₹{formatInr(country.visaCharge)}</span> per person
                       </p>
+                    ) : country.visaFeeBreakdown ? (
+                      <div className="text-sm text-gray-700 space-y-1 mt-1">
+                        {country.visaFeeBreakdown.items.map((item, idx) => (
+                          <p key={idx}>
+                            {item.label}: <span className="text-blue-600 font-semibold">{item.amount}</span>
+                          </p>
+                        ))}
+                        {country.visaFeeBreakdown.note && (
+                          <p className="text-xs text-gray-500 pt-1">{country.visaFeeBreakdown.note}</p>
+                        )}
+                      </div>
                     ) : country.serviceFee ? (
                       <div className="text-sm text-gray-700 space-y-1 mt-1">
                         {country.visaFee && (
@@ -196,7 +217,7 @@ const CountryDetails = () => {
                         </p>
                       </div>
                     ) : (
-                      <p className="text-blue-600">₹ {Number(country.price).toLocaleString("en-IN")}</p>
+                      <p className="text-blue-600">{country.priceLabel || `₹ ${Number(country.price).toLocaleString("en-IN")}`}</p>
                     )}
                   </div>
                 </div>
