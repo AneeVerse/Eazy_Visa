@@ -431,7 +431,7 @@ export const countryData = [
     "sampleVisaCopy": null,
     "pdfDownloads": [
       {
-        "name": "Visa Document Checklist (Updated)",
+        "name": "Visa Document Checklist",
         "url": "/pdf/Hungary Visa Checklist.pdf"
       },
       {
@@ -848,7 +848,7 @@ export const countryData = [
     "sampleVisaCopy": null,
     "pdfDownloads": [
       {
-        "name": "Visa Document Checklist (Updated)",
+        "name": "Visa Document Checklist",
         "url": "/pdf/Spain Visa Checklist.pdf"
       },
       {
@@ -1013,7 +1013,7 @@ export const countryData = [
     "sampleVisaCopy": null,
     "pdfDownloads": [
       {
-        "name": "Visa Document Checklist (Updated)",
+        "name": "Visa Document Checklist",
         "url": "/pdf/Switzerland Visa Checklist.pdf"
       },
       {
@@ -1483,7 +1483,7 @@ export const countryData = [
     "sampleVisaCopy": null,
     "pdfDownloads": [
       {
-        "name": "Business Visa Checklist (Updated)",
+        "name": "Business Visa Checklist",
         "url": "/pdf/Austria Visa Checklist.pdf"
       },
       {
@@ -1657,7 +1657,7 @@ export const countryData = [
     "sampleVisaCopy": null,
     "pdfDownloads": [
       {
-        "name": "Visa Document Checklist (Updated)",
+        "name": "Visa Document Checklist",
         "url": "/pdf/Belgium Visa Checklist.pdf"
       },
       {
@@ -4655,7 +4655,7 @@ export const countryData = [
     "entry": "Single / Multiple",
     "pdfDownloads": [
       {
-        "name": "Visa Document Checklist (Updated)",
+        "name": "Visa Document Checklist",
         "url": "/pdf/France Visa Checklist.pdf"
       },
       {
