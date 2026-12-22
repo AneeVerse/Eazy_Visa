@@ -30,6 +30,11 @@ import CountryVisaSolution from "../../../../../components/countries/CountryVisa
 import CountryDetailsServicesVisaSolution from "../../../../../components/countries/CountryDetailsServicesVisaSolution";
 import PopupForm from "../../../../../components/common/PopupForm";
 
+function getIndefiniteArticle(name) {
+  if (/^united\b/i.test(name.trim())) return "a";
+  return /^[aeiou]/i.test(name.trim()) ? "an" : "a";
+}
+
 function formatInr(amount) {
   const value = Number(amount);
   const hasPaise = Math.round(value * 100) % 100 !== 0;
@@ -238,10 +243,13 @@ const CountryDetails = () => {
             {/* Documents Required */}
             <section className="bg-white p-6 rounded-xl shadow-sm">
               <h2 className="text-3xl font-bold text-gray-800 pb-2">
-                Documents Required
+                {country.name} Visa Documents Required for Indians
               </h2>
 
-              <div className="w-[50px] h-[2px] bg-purple-600 mb-6" />
+              <div className="w-[50px] h-[2px] bg-purple-600 mb-4" />
+              <p className="text-gray-600 mb-6">
+                Below is the document checklist for Indian citizens applying for {getIndefiniteArticle(country.name)} {country.name} tourist visa.
+              </p>
               <div className="space-y-6">
                 {country.documentsRequired.map((doc, index) => (
                   <div key={index} className="space-y-3">

@@ -408,10 +408,9 @@ export const countryData = [
         "documents": [
           "Adult Visa Fee: ₹9,600",
           "Child Visa Fee: ₹4,800",
-          "VFS Service Charge: ₹2,560 (payable in cash)",
+          "VFS Service Charge: ₹2,560",
           "EazyVisas Service Fee: INR 3,000 per person",
-          "Processing Time: 15 calendar days from submission.",
-          "Note: Processing times and fees are subject to change as per Embassy/VFS updates. The above fees and requirements are based on the information provided and should be reconfirmed before submission."
+          "Processing Time: 15 calendar days from submission."
         ]
       }
     ],
@@ -438,16 +437,6 @@ export const countryData = [
       }
     ],
     "sampleVisaCopy": null,
-    "pdfDownloads": [
-      {
-        "name": "Visa Document Checklist",
-        "url": "/pdf/Hungary Visa Checklist.pdf"
-      },
-      {
-        "name": "Tourist Visa Checklist",
-        "url": "/pdf/HUNGARY TOURIST VISA CHECKLIST.pdf"
-      }
-    ],
     "processingTime": "15 calendar days",
     "visaFeeBreakdown": {
       "items": [
@@ -467,9 +456,9 @@ export const countryData = [
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "VFS service charge is payable in cash. Processing times and fees are subject to change."
-    }
+      ]
+    },
+    "pdfDownload": "/pdf/Hungary Visa Checklist.pdf"
   },
   {
     "id": 3,
@@ -654,7 +643,7 @@ export const countryData = [
           "VFS Service Charges: ₹849",
           "EazyVisas Service Fee: INR 3,000 per person",
           "Visa Processing Time: 15–17 working days.",
-          "Note: Visa fees and processing timelines are subject to change as per Embassy and VFS regulations. The final document requirements and acceptance are at the discretion of the Embassy/Consulate."
+          "Note: The final document requirements and acceptance are at the discretion of the Embassy/Consulate."
         ]
       }
     ],
@@ -700,8 +689,7 @@ export const countryData = [
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "Visa fees and processing timelines are subject to change as per Embassy and VFS regulations."
+      ]
     }
   },
   {
@@ -885,10 +873,9 @@ export const countryData = [
         "documents": [
           "Short-Stay Visa (Adult): INR 9,599",
           "Children between 6–12 years: INR 4,799",
-          "BLS Service Charges (including service, courier and SMS charges): INR 1,802",
+          "BLS Service Charges: INR 1,802",
           "EazyVisas Service Fee: INR 3,000 per person",
-          "Processing Time: 15 days.",
-          "Note: Visa fees and processing timelines are subject to change as per Embassy/Consulate and BLS requirements."
+          "Processing Time: 15 days."
         ]
       }
     ],
@@ -937,15 +924,14 @@ export const countryData = [
           "amount": "₹4,799"
         },
         {
-          "label": "BLS Service Charges (incl. service, courier & SMS)",
+          "label": "BLS Service Charges",
           "amount": "₹1,802"
         },
         {
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "Visa fees and processing timelines are subject to change as per Embassy/Consulate and BLS requirements."
+      ]
     }
   },
   {
@@ -1093,7 +1079,7 @@ export const countryData = [
           "Children between 6–12 years: ₹4,800",
           "VFS Charges: ₹3,100",
           "EazyVisas Service Fee: INR 3,000 per person",
-          "Note: Processing time and fees are subject to change as per Embassy and VFS guidelines."
+          "Note: Processing time and as per Embassy and VFS guidelines."
         ]
       }
     ],
@@ -1140,8 +1126,7 @@ export const countryData = [
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "Processing time and fees are subject to change as per Embassy and VFS guidelines."
+      ]
     }
   },
   {
@@ -1284,7 +1269,7 @@ export const countryData = [
         "documents": [
           "Adult Visa Fee: ₹9,790",
           "Child Visa Fee: ₹4,890",
-          "VFS Service Charges: ₹3,700 (must be paid online)",
+          "VFS Service Charges: ₹3,700",
           "EazyVisas Service Fee: INR 3,000 per person",
           "Visa Processing Time: Approximately 45 days. Processing time may vary depending on the Embassy/Consulate and individual application circumstances."
         ]
@@ -1323,8 +1308,7 @@ export const countryData = [
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "VFS service charges must be paid online."
+      ]
     }
   },
   {
@@ -1449,10 +1433,9 @@ export const countryData = [
         "documents": [
           "Adult Visa Fee (Single/Multiple Entry): ₹9,167",
           "Child Visa Fee (Single/Multiple Entry): ₹4,791",
-          "VFS Charges: ₹3,186 (VFS and SMS charges are payable in cash)",
+          "VFS Charges: ₹3,186",
           "EazyVisas Service Fee: INR 3,000 per person",
-          "Processing Time: 15 working days.",
-          "Note: Visa fees and service charges are subject to change as per the applicable exchange rate and VFS updates."
+          "Processing Time: 15 working days."
         ]
       }
     ],
@@ -1498,8 +1481,7 @@ export const countryData = [
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "VFS and SMS charges are payable in cash."
+      ]
     }
   },
   {
@@ -1636,7 +1618,6 @@ export const countryData = [
           "VFS Service Charges: ₹2,319",
           "EazyVisas Service Fee: INR 3,000 per person",
           "Processing Time (Delhi Submission): Minimum 15 calendar days. Applicants are advised to apply well in advance of their intended travel dates.",
-          "Visa fees and service charges are subject to change.",
           "Important: Submission of all the above documents does not guarantee visa approval. The Embassy may request additional documents or information during the application process."
         ]
       }
@@ -1664,16 +1645,6 @@ export const countryData = [
       }
     ],
     "sampleVisaCopy": null,
-    "pdfDownloads": [
-      {
-        "name": "Business Visa Checklist",
-        "url": "/pdf/Austria Visa Checklist.pdf"
-      },
-      {
-        "name": "Tourist Visa Checklist",
-        "url": "/pdf/Austria Tourist Visa checklist.pdf"
-      }
-    ],
     "processingTime": "Minimum 15 calendar days",
     "visaFeeBreakdown": {
       "items": [
@@ -1693,9 +1664,9 @@ export const countryData = [
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "Visa fees and service charges are subject to change."
-    }
+      ]
+    },
+    "pdfDownload": "/pdf/Austria Visa Checklist.pdf"
   },
   {
     "id": 9,
@@ -1836,7 +1807,7 @@ export const countryData = [
         "documents": [
           "Short-Stay Visa – Adult: ₹10,170",
           "Short-Stay Visa – Child (6–12 years): ₹5,085",
-          "VFS Service Charges: ₹2,825 (payable in cash)",
+          "VFS Service Charges: ₹2,825",
           "EazyVisas Service Fee: INR 3,000 per person",
           "Processing Time: Approximately 15 calendar days. Processing time may vary depending on the individual application and any additional verification required.",
           "Important: Submission of the above documents does not guarantee visa approval. The Embassy/Consulate may request additional documents or information if required."
@@ -1866,16 +1837,6 @@ export const countryData = [
       }
     ],
     "sampleVisaCopy": null,
-    "pdfDownloads": [
-      {
-        "name": "Visa Document Checklist",
-        "url": "/pdf/Belgium Visa Checklist.pdf"
-      },
-      {
-        "name": "Tourist Visa Checklist",
-        "url": "/pdf/Belgium Tourist visa checklist.pdf"
-      }
-    ],
     "processingTime": "Approximately 15 calendar days",
     "visaFeeBreakdown": {
       "items": [
@@ -1895,9 +1856,9 @@ export const countryData = [
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "VFS service charges are payable in cash."
-    }
+      ]
+    },
+    "pdfDownload": "/pdf/Belgium Visa Checklist.pdf"
   },
   {
     "id": 10,
@@ -2060,8 +2021,7 @@ export const countryData = [
           "Adult Visa Fee: ₹9,990",
           "GVCW Service Charges: ₹3,330",
           "EazyVisas Service Fee: INR 3,000 per person",
-          "Normal processing time: 15 working days from the date of submission. Processing time may be extended up to 45 working days, depending on the application and Embassy requirements.",
-          "Note: Fees and processing timelines are subject to change as per Embassy and GVCW updates."
+          "Normal processing time: 15 working days from the date of submission. Processing time may be extended up to 45 working days, depending on the application and Embassy requirements."
         ]
       }
     ],
@@ -2103,8 +2063,7 @@ export const countryData = [
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "Fees and processing timelines are subject to change as per Embassy and GVCW updates."
+      ]
     }
   },
   {
@@ -2267,8 +2226,7 @@ export const countryData = [
           "Visa Fee: EUR 90",
           "VFS Service Charge: EUR 20",
           "EazyVisas Service Fee: INR 3,000 per person",
-          "Biometric Submission: Mandatory",
-          "Note: Visa fees, VFS service charges, document requirements and processing timelines are subject to change as per the Embassy and VFS Global guidelines."
+          "Biometric Submission: Mandatory"
         ]
       }
     ],
@@ -2312,7 +2270,7 @@ export const countryData = [
           "amount": "₹3,000 per person"
         }
       ],
-      "note": "Biometric submission is mandatory. Fees and timelines are subject to Embassy and VFS Global guidelines."
+      "note": "Biometric submission is mandatory."
     }
   },
   {
@@ -2454,12 +2412,11 @@ export const countryData = [
       {
         "category": "Visa Fees & Processing Time",
         "documents": [
-          "Adult Visit Visa (30 days–1 year): ₹8,910 (payable online)",
+          "Adult Visit Visa (30 days–1 year): ₹8,910",
           "Child Visa: ₹4,450",
-          "VFS Service Charges: ₹1,900 (payable in cash)",
+          "VFS Service Charges: ₹1,900",
           "EazyVisas Service Fee: INR 3,000 per person",
-          "Estimated Processing Time: 12 working days.",
-          "Note: Fees, documentation requirements and processing timelines are based on the details provided and should be reconfirmed with the Danish Embassy/VFS before submission."
+          "Estimated Processing Time: 12 working days."
         ]
       }
     ],
@@ -2505,8 +2462,7 @@ export const countryData = [
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "Visa fee is payable online. VFS service charges are payable in cash."
+      ]
     }
   },
   {
@@ -2658,10 +2614,10 @@ export const countryData = [
         "documents": [
           "Visa Fee – Adult: ₹8,900",
           "Visa Fee – Child (6–12 years): ₹4,450",
-          "VFS Service Charges: ₹1,900 (payable in cash only)",
+          "VFS Service Charges: ₹1,900",
           "EazyVisas Service Fee: INR 3,000 per person",
           "Estimated Processing Time: 15 calendar days.",
-          "Note: Processing time may vary depending on the Embassy's requirements and individual application circumstances. Fees are subject to change."
+          "Note: Processing time may vary depending on the Embassy's requirements and individual application circumstances."
         ]
       }
     ],
@@ -2707,8 +2663,7 @@ export const countryData = [
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "VFS service charges are payable in cash only. Fees are subject to change."
+      ]
     }
   },
   {
@@ -2876,7 +2831,7 @@ export const countryData = [
         "documents": [
           "Adult Visa Fee: EUR 90",
           "Children between 6–12 years: EUR 45",
-          "VFS Service Charges: ₹2,040 (payable in cash)",
+          "VFS Service Charges: ₹2,040",
           "EazyVisas Service Fee: INR 3,000 per person",
           "Processing Time: Approximately 10–12 calendar days.",
           "Note: Processing time is indicative and may vary depending on the Embassy's assessment and requirements."
@@ -2926,8 +2881,7 @@ export const countryData = [
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "VFS service charges are payable in cash."
+      ]
     }
   },
   {
@@ -3088,12 +3042,11 @@ export const countryData = [
       {
         "category": "Visa Fees & Processing Time",
         "documents": [
-          "Adult Visit Visa (30 days–1 year): ₹9,180 (payable online)",
+          "Adult Visit Visa (30 days–1 year): ₹9,180",
           "Child Visa: ₹4,590",
-          "VFS Service Charges: ₹2,958 (payable in cash)",
+          "VFS Service Charges: ₹2,958",
           "EazyVisas Service Fee: INR 3,000 per person",
-          "Processing Time: Approximately 10–15 working days.",
-          "Note: Visa fees and processing times are subject to change as per Embassy/VFS guidelines."
+          "Processing Time: Approximately 10–15 working days."
         ]
       }
     ],
@@ -3139,8 +3092,7 @@ export const countryData = [
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "Visa fees must be paid online. VFS service charges are payable in cash."
+      ]
     }
   },
   {
@@ -3493,8 +3445,7 @@ export const countryData = [
           "Child Visa Fee (6–12 years): ₹4,752",
           "VFS Service Charges: ₹1,026",
           "EazyVisas Service Fee: INR 3,000 per person",
-          "Processing Time: 15 working days.",
-          "Note: Visa fees and processing times are subject to change as per the Embassy/Consulate and VFS Global guidelines."
+          "Processing Time: 15 working days."
         ]
       }
     ],
@@ -3540,8 +3491,7 @@ export const countryData = [
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "Visa fees and processing times are subject to change as per Embassy/Consulate and VFS Global guidelines."
+      ]
     }
   },
   {
@@ -3774,7 +3724,7 @@ export const countryData = [
           "VFS Service Charges: ₹2,553",
           "EazyVisas Service Fee: INR 3,000 per person",
           "Standard Visa Processing Time: Approximately 30 calendar days.",
-          "Note: Visa fees and VFS service charges are subject to change without prior notice. Visa approval is at the sole discretion of the Embassy of the Republic of Croatia."
+          "Note: Visa approval is at the sole discretion of the Embassy of the Republic of Croatia."
         ]
       }
     ],
@@ -3816,8 +3766,7 @@ export const countryData = [
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "Visa fees and VFS service charges are subject to change without prior notice."
+      ]
     }
   },
   {
@@ -3898,8 +3847,7 @@ export const countryData = [
           "Adult Visa Fee: INR 9,173",
           "Child Between 6–12 Years: INR 4,587",
           "VFS Service Charge: INR 2,690",
-          "EazyVisas Service Fee: INR 3,000 per person",
-          "Note: Visa fees and VFS service charges are subject to change without prior notice."
+          "EazyVisas Service Fee: INR 3,000 per person"
         ]
       },
       {
@@ -3963,8 +3911,7 @@ export const countryData = [
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "Visa fees and VFS service charges are subject to change without prior notice."
+      ]
     }
   },
   {
@@ -4147,10 +4094,10 @@ export const countryData = [
         "documents": [
           "Adult Visa Fee: ₹9,100",
           "Child Visa Fee: ₹4,600",
-          "VFS Service Charges: ₹1,930 (payable in cash)",
+          "VFS Service Charges: ₹1,930",
           "EazyVisas Service Fee: INR 3,000 per person",
           "Minimum Processing Time: 15 working days.",
-          "Note: Processing time may vary depending on the application and the Consulate's requirements. Fees are subject to change."
+          "Note: Processing time may vary depending on the application and the Consulate's requirements."
         ]
       }
     ],
@@ -4196,8 +4143,7 @@ export const countryData = [
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "VFS service charges are payable in cash. Fees are subject to change."
+      ]
     }
   },
   {
@@ -4890,8 +4836,7 @@ export const countryData = [
           "Bulgaria Visa Fee: ₹9,900",
           "VFS Service Charges: ₹2,530",
           "EazyVisas Service Fee: INR 3,000 per person",
-          "Estimated Processing Time: Approximately 15 working days from the date of submission of the visa application.",
-          "Note: Visa fees and VFS service charges are subject to change without prior notice."
+          "Estimated Processing Time: Approximately 15 working days from the date of submission of the visa application."
         ]
       }
     ],
@@ -4910,8 +4855,7 @@ export const countryData = [
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "Visa fees and VFS service charges are subject to change without prior notice."
+      ]
     }
   },
   {
@@ -5073,8 +5017,7 @@ export const countryData = [
           "Child between 6 to 12 years: ₹4,500",
           "VFS Service Charges: ₹2,022",
           "EazyVisas Service Fee: INR 3,000 per person",
-          "Processing Time: Approximately 20 calendar days for a decision on the visa application.",
-          "Note: Visa fees and processing timelines are subject to change and are determined by the Embassy/Consulate and VFS Global."
+          "Processing Time: Approximately 20 calendar days for a decision on the visa application."
         ]
       }
     ],
@@ -5097,8 +5040,7 @@ export const countryData = [
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "Visa fees and processing timelines are subject to change and are determined by the Embassy/Consulate and VFS Global."
+      ]
     }
   },
   {
@@ -5247,16 +5189,6 @@ export const countryData = [
     "lengthOfStay": "Up to 90 days",
     "validity": "6 months",
     "entry": "Single / Multiple",
-    "pdfDownloads": [
-      {
-        "name": "Visa Document Checklist",
-        "url": "/pdf/France Visa Checklist.pdf"
-      },
-      {
-        "name": "Tourist Visa Checklist",
-        "url": "/pdf/France Tourist Visa Checklist.pdf"
-      }
-    ],
     "rejectionReasons": [
       {
         "title": "Insufficient Travel Insurance",
@@ -5414,7 +5346,7 @@ export const countryData = [
           "Short-Stay / Transit Visa (Adult): ₹9,901",
           "VFS Service Charges: ₹2,333",
           "EazyVisas Service Fee: INR 3,000 per person",
-          "Note: Visa fees and VFS service charges are subject to change. Processing time may vary depending on the Consulate's workload."
+          "Processing time may vary depending on the Consulate's workload."
         ]
       }
     ],
@@ -5433,9 +5365,9 @@ export const countryData = [
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "Visa fees and VFS service charges are subject to change."
-    }
+      ]
+    },
+    "pdfDownload": "/pdf/France Visa Checklist.pdf"
   },
   {
     "id": 2005,
@@ -5606,10 +5538,9 @@ export const countryData = [
         "documents": [
           "Adult Visa Fee: ₹9,050",
           "Child Visa Fee: ₹4,525",
-          "VFS Service Charge: ₹2,715 (payable in cash)",
+          "VFS Service Charge: ₹2,715",
           "EazyVisas Service Fee: INR 3,000 per person",
-          "Processing Time: 15 days from the date of submission.",
-          "Note: Visa fees, service charges, processing times and document requirements are subject to change. Please verify the latest requirements with the Embassy of Latvia/VFS before submission."
+          "Processing Time: 15 days from the date of submission."
         ]
       }
     ],
@@ -5626,14 +5557,13 @@ export const countryData = [
         },
         {
           "label": "VFS Service Charge",
-          "amount": "₹2,715 (payable in cash)"
+          "amount": "₹2,715"
         },
         {
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "Visa fees, service charges, processing times and document requirements are subject to change."
+      ]
     }
   },
   {
@@ -5791,7 +5721,7 @@ export const countryData = [
           "VFS Service Charges: ₹2,191",
           "EazyVisas Service Fee: INR 3,000 per person",
           "Visa Processing Time: 14–17 working days (approximate).",
-          "Note: INR equivalents and service charges may change depending on the applicable exchange rate and VFS fee updates. Processing time may vary depending on the Embassy's requirements and individual application circumstances."
+          "Note: Processing time may vary depending on the Embassy's requirements and individual application circumstances."
         ]
       }
     ],
@@ -5810,8 +5740,7 @@ export const countryData = [
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "INR equivalents and service charges may change depending on exchange rate and VFS updates."
+      ]
     }
   },
   {
@@ -5973,10 +5902,9 @@ export const countryData = [
         "documents": [
           "Short-Stay Visa – Adult: ₹9,900",
           "Short-Stay Visa – Child (6–12 years): ₹4,950",
-          "VFS Service Charges: ₹2,420 (payable in cash)",
+          "VFS Service Charges: ₹2,420",
           "EazyVisas Service Fee: INR 3,000 per person",
-          "Minimum Processing Time: 10 days (indicative and may vary depending on the application and Embassy requirements).",
-          "Note: Please verify the latest visa fees, document requirements and processing timelines with the Luxembourg Embassy/VFS before submission."
+          "Minimum Processing Time: 10 days (indicative and may vary depending on the application and Embassy requirements)."
         ]
       }
     ],
@@ -5999,8 +5927,7 @@ export const countryData = [
           "label": "EazyVisas Service Fee",
           "amount": "₹3,000 per person"
         }
-      ],
-      "note": "VFS service charges are payable in cash. Fees are subject to change."
+      ]
     }
   },
   {
